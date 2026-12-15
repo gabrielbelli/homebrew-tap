@@ -1,10 +1,10 @@
 cask "earshot" do
-  version "1.0.0"
-  sha256 "701626d914e65fd7f2cbc4fcf05168bae90330bbf3c4719fe66da16a36642d67"
+  version "1.1.0"
+  sha256 "7be3772f8b0d469a66a1fe05d22b75e8e38fb09cff2b58de78f2640338d50a39"
 
   url "https://github.com/gabrielbelli/earshot/releases/download/v#{version}/earshot-#{version}.zip"
   name "Earshot"
-  desc "Headset battery, settings and audio switching in the menu bar"
+  desc "Headset and Lark battery, settings and audio switching in the menu bar"
   homepage "https://github.com/gabrielbelli/earshot"
 
   depends_on macos: :sonoma
