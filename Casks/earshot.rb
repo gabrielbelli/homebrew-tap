@@ -1,6 +1,6 @@
 cask "earshot" do
-  version "1.1.0"
-  sha256 "7be3772f8b0d469a66a1fe05d22b75e8e38fb09cff2b58de78f2640338d50a39"
+  version "1.1.1"
+  sha256 "d000eed14a2a3cb9c4c7a97b7096a968f382d2c69662951763e374cd9984e009"
 
   url "https://github.com/gabrielbelli/earshot/releases/download/v#{version}/earshot-#{version}.zip"
   name "Earshot"
