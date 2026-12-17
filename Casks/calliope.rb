@@ -1,6 +1,6 @@
 cask "calliope" do
-  version "0.2.0"
-  sha256 "8bd68ea4101de3d3d80dc28d8f467d82b4a7c5fb06d2583baad36878fa4c4617"
+  version "0.3.0"
+  sha256 "b87b921963109cd08c0b28746b43ac688f8b3e72661831b9c6f32f54145a2bae"
 
   url "https://github.com/gabrielbelli/calliope/releases/download/v#{version}/calliope-#{version}-arm64.tar.gz"
   name "Calliope"
