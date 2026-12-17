@@ -1,6 +1,6 @@
 cask "earshot" do
-  version "1.1.1"
-  sha256 "d000eed14a2a3cb9c4c7a97b7096a968f382d2c69662951763e374cd9984e009"
+  version "2.0.0"
+  sha256 "fad270fba61216423c4e1027900fa53e432193ef482fdad23b7c9b12c9aab0ef"
 
   url "https://github.com/gabrielbelli/earshot/releases/download/v#{version}/earshot-#{version}.zip"
   name "Earshot"
@@ -29,5 +29,10 @@ cask "earshot" do
 
   uninstall quit: "com.gabrielbelli.Earshot"
 
-  zap trash: "~/Library/Preferences/com.gabrielbelli.Earshot.plist"
+  zap trash: [
+    "~/Library/Application Support/Earshot",
+    "~/Library/Caches/com.gabrielbelli.Earshot",
+    "~/Library/Logs/earshot-streamdeck.log",
+    "~/Library/Preferences/com.gabrielbelli.Earshot.plist",
+  ]
 end
